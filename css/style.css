@@ -148,7 +148,7 @@ a {
 .rodape__texto {
     font-size: var(--tamanho-subtextos);
     color: var(--cor-subtextos);
-    margin: 1em 12em 2em;
+    /* margin: 1em 12em 2em; */
 }
 
 /* Pseudo Classes */
@@ -159,4 +159,37 @@ a {
 
 .principal__botao-primario:hover, .principal__botao-secundario:hover {
     background-color: var(--efeito-botao-azul);
+}
+
+/* Responsividade - Mobile */
+@media screen and (max-width: 768px) {
+    .container {
+        display: block;
+        background-image: none;
+    }
+
+    .principal__imagem {
+        width: 50vw;
+    }
+
+    .container__caixa {
+        margin: 2em 2em;
+    }
+
+    .secundario {
+        margin: 0;
+        text-align: center;
+    }
+
+    .secundario__imagem {
+        width: 50vw;
+    }
+
+    .dispositivos__lista {
+        display: block;
+    }
+
+    .rodape__lista {
+        display: block;
+    }
 }
