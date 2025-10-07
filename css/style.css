@@ -1,0 +1,162 @@
+/*Variávies*/
+:root{
+    --cor-fundo: #00030C;
+    --cor-titulos: #FFF;
+    --cor-textos: #F9F9F9;
+    --cor-subtextos: #C0C0C0;
+    --cor-botao-azul: #167BF7;
+    --efeito-botao-azul: #3c92fa;
+    --fonte-principal: 'Inter';
+    --tamanho-titulo-principal: 1.75rem;
+    --tamanho-titulo-categorias: 3rem;
+    --tamanho-textos: 1rem;
+    --tamanho-subtextos: 0.75rem;
+}
+
+/*Universal e Tags inteiras*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-principal);
+    font-size: var(--tamanho-textos);
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-titulos);
+}
+
+/*Página Principal*/
+.principal {
+    background-image: url("/img/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    align-items: center;
+    text-align: center;
+}
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.container__caixa {
+    margin: 0 6em;
+}
+
+.principal__titulo {
+    font-size: var(--tamanho-titulo-principal);
+    color: var(--cor-titulos);
+    font-weight: 700;
+}
+
+.principal__botao-primario, .principal__botao-secundario {
+    border-radius: 4px;
+    padding: 1em;
+    display: block;
+    margin-bottom: 1em;
+}
+
+.principal__botao-primario {
+    background: var(--cor-botao-azul);
+}
+
+.principal__botao-secundario {
+    background: transparent;
+    border: 1px solid var(--cor-titulos);
+}
+
+.principal__texto {
+    font-size: var(--tamanho-subtextos);
+    color: var(--cor-subtextos);
+    font-size: 0.75rem;
+}
+
+.principal__imagem {
+    margin: 1em 0 2em 0;
+}
+
+/*Páginas Secundárias*/
+.secundario {
+    align-items: center;
+    margin: 0 10em;
+}
+
+.secundario__imagem {
+    width: 80%;
+}
+
+.secundario__titulo {
+    font-size: var(--tamanho-titulo-categorias);
+    color: var(--cor-titulos);
+}
+
+.secundario__texto {
+    color: var(--cor-subtextos);
+    font-size: var(--tamanho-textos);
+}
+
+.secundario__botao {
+    display: inline-block;
+    margin-top: 1em;
+}
+
+/* Quinta Página - Dispositivos */
+.dispositivos__titulo {
+    color: var(--cor-titulos);
+    font-size: 3rem;
+}
+
+.lista__item {
+    color: var(--cor-textos);
+    font-size: 2rem;
+}
+
+.dispositivos {
+    text-align: center;
+}
+
+.dispositivos__lista {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 5em 0;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    margin: 15em 0;
+}
+
+.rodape__lista {
+    color: var(--cor-titulos);
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+.rodape__links {
+    margin: 2em;
+}
+
+.rodape__texto {
+    font-size: var(--tamanho-subtextos);
+    color: var(--cor-subtextos);
+    margin: 1em 12em 2em;
+}
+
+/* Pseudo Classes */
+
+.rodape__links:hover{
+    color: var(--efeito-botao-azul);
+}
+
+.principal__botao-primario:hover, .principal__botao-secundario:hover {
+    background-color: var(--efeito-botao-azul);
+}
